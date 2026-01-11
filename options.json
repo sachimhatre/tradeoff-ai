@@ -1,0 +1,27 @@
+{
+  "aws_lambda": {
+    "pros": [
+      "Low operational cost",
+      "Automatic scaling",
+      "No server management"
+    ],
+    "cons": [
+      "Cold start latency",
+      "Vendor lock-in"
+    ],
+    "best_for": "Event-driven and short-running tasks",
+    "trade_off": "Simplicity vs execution control"
+  },
+  "ec2": {
+    "pros": [
+      "Full server control",
+      "No cold starts"
+    ],
+    "cons": [
+      "Higher maintenance",
+      "Manual scaling"
+    ],
+    "best_for": "Long-running or custom workloads",
+    "trade_off": "Control vs operational overhead"
+  }
+}

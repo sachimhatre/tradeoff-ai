@@ -1,0 +1,8 @@
+name: tradeoff-ai-dev
+description: Workflow for building comparison-based AI tools
+
+steps:
+  - understand user constraints
+  - analyze available options
+  - generate structured comparison
+  - validate trade-offs instead of conclusions
